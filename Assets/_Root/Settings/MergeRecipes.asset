@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa8529233a70f2d47b7599221813ef13, type: 3}
+  m_Name: MergeRecipes
+  m_EditorClassIdentifier: 
+  Recipes:
+  - Ingredient: {fileID: 11400000, guid: aebcce523c6ccb54685ae83443a1b271, type: 2}
+    Result: {fileID: 11400000, guid: 646dbcda81a6eff44a9d64450dbaf559, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 646dbcda81a6eff44a9d64450dbaf559, type: 2}
+    Result: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+    Result: {fileID: 11400000, guid: 5f29e7af008f38641a4e3ebb2ee887da, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 5f29e7af008f38641a4e3ebb2ee887da, type: 2}
+    Result: {fileID: 11400000, guid: 980fbfe95a6d2214cb1db32bd203afb1, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 980fbfe95a6d2214cb1db32bd203afb1, type: 2}
+    Result: {fileID: 11400000, guid: 36db61d1aa629a144bf92c75a23a7490, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 36db61d1aa629a144bf92c75a23a7490, type: 2}
+    Result: {fileID: 11400000, guid: 64b5d053b0c35214fb00a1bf40dfdedd, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 64b5d053b0c35214fb00a1bf40dfdedd, type: 2}
+    Result: {fileID: 11400000, guid: 65db6881a8583064b9e9cabc769e476a, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 65db6881a8583064b9e9cabc769e476a, type: 2}
+    Result: {fileID: 11400000, guid: e392c29a87dd6eb4fba6e96b1ea93f54, type: 2}
+  - Ingredient: {fileID: 11400000, guid: e392c29a87dd6eb4fba6e96b1ea93f54, type: 2}
+    Result: {fileID: 11400000, guid: 478b991422cb7504d897ec5862d884cb, type: 2}
+  - Ingredient: {fileID: 11400000, guid: 478b991422cb7504d897ec5862d884cb, type: 2}
+    Result: {fileID: 11400000, guid: dbc3d52ea94069444a9bebe0ab95b5d2, type: 2}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ee239387a325b842bb8fe1142ac3b2a, type: 3}
+  m_Name: ProjectileSettings
+  m_EditorClassIdentifier: 
+  Sprite: {fileID: 2015020700, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+  Tint: {r: 1, g: 1, b: 1, a: 1}
+  VisualSize: {x: 0.36, y: 0.36}
+  Skins: {fileID: 11400000, guid: b5b6d49c307641a1883a8f6ffb3acdf1, type: 2}
+  DefaultSkinNumber: 1
+  Speed: 14.625
+  HitPadding: 0.045
+  PrewarmCount: 64

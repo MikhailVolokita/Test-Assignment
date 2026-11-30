@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8f9717210a24d87b307115c6b811bf7, type: 3}
+  m_Name: DebugOverlaySettings
+  m_EditorClassIdentifier: 
+  Enabled: 1
+  PauseBattleWhileOpen: 1
+  ShowFpsOnStart: 0
+  ReferenceResolution: {x: 1080, y: 1920}
+  ButtonHeight: 0.75
+  ButtonOffset: {x: -8, y: 0}
+  SortingOrder: 32760
+  SourceFont: {fileID: 12800000, guid: e3265ab4bf004d28a9537516768c1c75, type: 3}

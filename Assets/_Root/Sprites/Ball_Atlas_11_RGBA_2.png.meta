@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: e0ed52e6ddf8856499787ab37ada798e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9020785873920163041
+    second: Ball_Smooth_2
+  - first:
+      213: -8692380508159982064
+    second: Ball_Smooth_4
+  - first:
+      213: 8352137631006421560
+    second: Ball_Smooth_8
+  - first:
+      213: -7173139305552718380
+    second: Ball_Smooth_16
+  - first:
+      213: -4157119494023181440
+    second: Ball_Smooth_32
+  - first:
+      213: 4905956789942393576
+    second: Ball_Smooth_64
+  - first:
+      213: -8673561480820011871
+    second: Ball_Smooth_128
+  - first:
+      213: -5104705516630166044
+    second: Ball_Smooth_256
+  - first:
+      213: 1491053850706000963
+    second: Ball_Smooth_512
+  - first:
+      213: -9133669427008832509
+    second: Ball_Smooth_1024
+  - first:
+      213: 976748872252615877
+    second: Ball_Spiked_2
+  - first:
+      213: -7114416218179630251
+    second: Ball_Spiked_4
+  - first:
+      213: 5732196148698650948
+    second: Ball_Spiked_8
+  - first:
+      213: 6350465984973916351
+    second: Ball_Spiked_16
+  - first:
+      213: 3604838815383658181
+    second: Ball_Spiked_32
+  - first:
+      213: -3108524870098072412
+    second: Ball_Spiked_64
+  - first:
+      213: 7940359709033949758
+    second: Ball_Spiked_128
+  - first:
+      213: 2629408799580581624
+    second: Ball_Spiked_256
+  - first:
+      213: 7762221959820200590
+    second: Ball_Spiked_512
+  - first:
+      213: -2082943625404393504
+    second: Ball_Spiked_1024
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ball_Smooth_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 767
+        width: 239
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec7fd945f4403d70800000000000000
+      internalID: 9020785873920163041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 768
+        width: 240
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01648966bf57e5780800000000000000
+      internalID: -8692380508159982064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_8
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 767
+        width: 245
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8327f438ce0c8e370800000000000000
+      internalID: 8352137631006421560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_16
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 767
+        width: 243
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d553287ec3e37c90800000000000000
+      internalID: -7173139305552718380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_32
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 767
+        width: 243
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b85e578d1fe46c0800000000000000
+      internalID: -4157119494023181440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_64
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 510
+        width: 249
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea9ee325b5751440800000000000000
+      internalID: 4905956789942393576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_128
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 510
+        width: 247
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac4636a9c151a780800000000000000
+      internalID: -8673561480820011871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_256
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 509
+        width: 249
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e53846e0617829b0800000000000000
+      internalID: -5104705516630166044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_512
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 509
+        width: 247
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c3f48c39941b410800000000000000
+      internalID: 1491053850706000963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Smooth_1024
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 509
+        width: 248
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cfa436c00be3180800000000000000
+      internalID: -9133669427008832509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 260
+        width: 260
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc616d9ceb1e8d00800000000000000
+      internalID: 976748872252615877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_4
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 260
+        width: 258
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b0023b424844d90800000000000000
+      internalID: -7114416218179630251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_8
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 258
+        width: 259
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4499b0ad60adc8f40800000000000000
+      internalID: 5732196148698650948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_16
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 259
+        width: 260
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb84298ca23612850800000000000000
+      internalID: 6350465984973916351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_32
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 260
+        width: 262
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce9b77adc5f60230800000000000000
+      internalID: 3604838815383658181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_64
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 10
+        width: 264
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac465ea91d4cd4d0800000000000000
+      internalID: -3108524870098072412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_128
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 12
+        width: 259
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aeac5e513d13e60800000000000000
+      internalID: 7940359709033949758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_256
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 10
+        width: 263
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe694c3f598d7420800000000000000
+      internalID: 2629408799580581624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_512
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 11
+        width: 262
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ac1d61fb3f8bb60800000000000000
+      internalID: 7762221959820200590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ball_Spiked_1024
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 11
+        width: 264
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e75b900fc5e713e0800000000000000
+      internalID: -2082943625404393504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ball_Smooth_1024: -9133669427008832509
+      Ball_Smooth_128: -8673561480820011871
+      Ball_Smooth_16: -7173139305552718380
+      Ball_Smooth_2: 9020785873920163041
+      Ball_Smooth_256: -5104705516630166044
+      Ball_Smooth_32: -4157119494023181440
+      Ball_Smooth_4: -8692380508159982064
+      Ball_Smooth_512: 1491053850706000963
+      Ball_Smooth_64: 4905956789942393576
+      Ball_Smooth_8: 8352137631006421560
+      Ball_Spiked_1024: -2082943625404393504
+      Ball_Spiked_128: 7940359709033949758
+      Ball_Spiked_16: 6350465984973916351
+      Ball_Spiked_2: 976748872252615877
+      Ball_Spiked_256: 2629408799580581624
+      Ball_Spiked_32: 3604838815383658181
+      Ball_Spiked_4: -7114416218179630251
+      Ball_Spiked_512: 7762221959820200590
+      Ball_Spiked_64: -3108524870098072412
+      Ball_Spiked_8: 5732196148698650948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

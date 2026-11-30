@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5ccbf9e9d69029429e3cea2e3bb7889, type: 3}
+  m_Name: BattleRewardParticlesSettings
+  m_EditorClassIdentifier: 
+  ParticlePrefab: {fileID: 3573312636029709918, guid: 69a29db8a7609bb47a52835edfc95d6b, type: 3}
+  CoinsTexture: {fileID: 2800000, guid: efa586cd8eff8fd47b4e1ed0aec19d2a, type: 3}
+  GemsTexture: {fileID: 2800000, guid: aa14fe86645cdcb4fa1013c427e53638, type: 3}
+  DelayBeforeFlight: 0.55
+  FlightDuration: 0.65
+  FlightEase: 8
+  ParticleSize: 65
+  CoinsScaleMultiplier: 2
+  GemsScaleMultiplier: 1
+  ScatterRadius: 36
+  ScatterSpeed: 250
+  MaxParticlesPerReward: 6
+  PrewarmBursts: 8

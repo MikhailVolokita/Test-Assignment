@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3c766e028041e797fc1055c6a0d278, type: 3}
+  m_Name: LevelsSettings
+  m_EditorClassIdentifier: 
+  GameplayLevels:
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 976748872252615877, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: aebcce523c6ccb54685ae83443a1b271, type: 2}
+      SpawnTier: {fileID: 11400000, guid: aebcce523c6ccb54685ae83443a1b271, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 2
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: -7114416218179630251, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 646dbcda81a6eff44a9d64450dbaf559, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 646dbcda81a6eff44a9d64450dbaf559, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 4
+      PositionFromTop: {x: 3.0375, y: 2.025}
+      Velocity: {x: -2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 5732196148698650948, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 8
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 6350465984973916351, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 5f29e7af008f38641a4e3ebb2ee887da, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 5f29e7af008f38641a4e3ebb2ee887da, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 16
+      PositionFromTop: {x: 3.0375, y: 2.025}
+      Velocity: {x: -2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 3604838815383658181, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 980fbfe95a6d2214cb1db32bd203afb1, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 980fbfe95a6d2214cb1db32bd203afb1, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 32
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: -3108524870098072412, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 36db61d1aa629a144bf92c75a23a7490, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 36db61d1aa629a144bf92c75a23a7490, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 64
+      PositionFromTop: {x: 3.0375, y: 2.025}
+      Velocity: {x: -2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 7940359709033949758, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 64b5d053b0c35214fb00a1bf40dfdedd, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 64b5d053b0c35214fb00a1bf40dfdedd, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 128
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 2629408799580581624, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 65db6881a8583064b9e9cabc769e476a, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 65db6881a8583064b9e9cabc769e476a, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 256
+      PositionFromTop: {x: 3.0375, y: 2.025}
+      Velocity: {x: -2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 7762221959820200590, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: e392c29a87dd6eb4fba6e96b1ea93f54, type: 2}
+      SpawnTier: {fileID: 11400000, guid: e392c29a87dd6eb4fba6e96b1ea93f54, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 512
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: -2082943625404393504, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: 478b991422cb7504d897ec5862d884cb, type: 2}
+      SpawnTier: {fileID: 11400000, guid: 478b991422cb7504d897ec5862d884cb, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 1024
+      PositionFromTop: {x: 3.0375, y: 2.025}
+      Velocity: {x: -2, y: -7.2}
+    InitialBalls: []
+  - Name: 
+    LevelIcon: {fileID: 0}
+    BallIcon: {fileID: 7425890467683598188, guid: 3df5e770404831e42990f690a3f8aa84, type: 3}
+    SpawnNextWhenFieldCleared: 1
+    Spawners:
+    - Tier: {fileID: 11400000, guid: dbc3d52ea94069444a9bebe0ab95b5d2, type: 2}
+      SpawnTier: {fileID: 11400000, guid: dbc3d52ea94069444a9bebe0ab95b5d2, type: 2}
+      Count: 5
+      Time: 0
+      Spacing: 12
+      Health: 2048
+      PositionFromTop: {x: -3.0375, y: 2.025}
+      Velocity: {x: 2, y: -7.2}
+    InitialBalls: []
+  LoopGameplayLevels: 1
+  Levels:
+  - Name: Summer
+    Background: {fileID: -6731476214902976772, guid: 40d224344c35f1342bb4332d279dce49, type: 3}
+    Ground: {fileID: 16094720396489048, guid: 12706bcbbf2da754eaa436791cfb4af5, type: 3}
+    LevelIcon: {fileID: -4784012906846909343, guid: 5bcb3206be0b9004c88bd819eaa57c88, type: 3}
+    BallIcon: {fileID: 9020785873920163041, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+  - Name: Desert
+    Background: {fileID: 3670125246330099229, guid: 40d224344c35f1342bb4332d279dce49, type: 3}
+    Ground: {fileID: 7332225766337477099, guid: 12706bcbbf2da754eaa436791cfb4af5, type: 3}
+    LevelIcon: {fileID: -7286899224924770919, guid: 5bcb3206be0b9004c88bd819eaa57c88, type: 3}
+    BallIcon: {fileID: -8692380508159982064, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+  - Name: Snow
+    Background: {fileID: -6232223209717665866, guid: 40d224344c35f1342bb4332d279dce49, type: 3}
+    Ground: {fileID: 4611921046476660736, guid: 12706bcbbf2da754eaa436791cfb4af5, type: 3}
+    LevelIcon: {fileID: -1233903020559949832, guid: 5bcb3206be0b9004c88bd819eaa57c88, type: 3}
+    BallIcon: {fileID: 8352137631006421560, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+  - Name: Volcano
+    Background: {fileID: 2843007683336276201, guid: 40d224344c35f1342bb4332d279dce49, type: 3}
+    Ground: {fileID: 5986651137416091432, guid: 12706bcbbf2da754eaa436791cfb4af5, type: 3}
+    LevelIcon: {fileID: 2043128128333671539, guid: 5bcb3206be0b9004c88bd819eaa57c88, type: 3}
+    BallIcon: {fileID: -7173139305552718380, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+  - Name: Night
+    Background: {fileID: -8563893487073520201, guid: 40d224344c35f1342bb4332d279dce49, type: 3}
+    Ground: {fileID: -6078055567183119452, guid: 12706bcbbf2da754eaa436791cfb4af5, type: 3}
+    LevelIcon: {fileID: 4160141295420636408, guid: 5bcb3206be0b9004c88bd819eaa57c88, type: 3}
+    BallIcon: {fileID: -4157119494023181440, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+  LoopBackgrounds: 1
+  OverrideBackground: 0
+  DebugLevelNumber: 1

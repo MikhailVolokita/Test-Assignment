@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d543eb74401cbc40943e8e8d34afddd, type: 3}
+  m_Name: FeedbackSettings
+  m_EditorClassIdentifier: 
+  Shot:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  Hit:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  Spawn:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  Merge:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0.1125
+  MergeTextPrefab: {fileID: 3747136063275835004, guid: 0101963c0e857334a80feb28e7e0c807, type: 3}
+  BallDestroyed:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0.045
+  GeneratorDestroyed:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0.1575
+  Victory:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  Defeat:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  Evolution:
+    Prefab: {fileID: 0}
+    Sound: {fileID: 0}
+    Lifetime: 2
+    Scale: 1
+    CameraShake: 0
+  HitFlashDuration: 0.065
+  HitFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  HitFlashStrength: 0.8
+  ShakeDecay: 10
+  SoundVolume: 0.6

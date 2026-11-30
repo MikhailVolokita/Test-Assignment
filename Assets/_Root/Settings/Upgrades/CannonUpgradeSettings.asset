@@ -1,0 +1,467 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c6b8378cfb3e4c4faf545f31a83c6df, type: 3}
+  m_Name: CannonUpgradeSettings
+  m_EditorClassIdentifier: 
+  Type: 0
+  Title: FireRate
+  Levels:
+  - Price: 65
+    Value: 60
+    Icon: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Wood
+      Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 90
+    Value: 70
+    Icon: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Wood
+      Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 120
+    Value: 80
+    Icon: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Wood
+      Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 165
+    Value: 90
+    Icon: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Wood
+      Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 220
+    Value: 120
+    Icon: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Stone
+      Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 300
+    Value: 130
+    Icon: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Stone
+      Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 405
+    Value: 140
+    Icon: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Stone
+      Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 550
+    Value: 150
+    Icon: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Stone
+      Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 740
+    Value: 160
+    Icon: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Stone
+      Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1000
+    Value: 190
+    Icon: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Bronze
+      Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1135
+    Value: 200
+    Icon: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Bronze
+      Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1180
+    Value: 210
+    Icon: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Bronze
+      Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1245
+    Value: 220
+    Icon: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Bronze
+      Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1330
+    Value: 230
+    Icon: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Bronze
+      Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1445
+    Value: 260
+    Icon: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Steel
+      Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1600
+    Value: 270
+    Icon: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Steel
+      Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 1810
+    Value: 280
+    Icon: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Steel
+      Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 2095
+    Value: 290
+    Icon: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Steel
+      Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 2480
+    Value: 300
+    Icon: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Steel
+      Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3000
+    Value: 330
+    Icon: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Sapphire
+      Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3200
+    Value: 340
+    Icon: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Sapphire
+      Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3270
+    Value: 350
+    Icon: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Sapphire
+      Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3365
+    Value: 360
+    Icon: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Sapphire
+      Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3495
+    Value: 370
+    Icon: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Sapphire
+      Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3665
+    Value: 400
+    Icon: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Gold
+      Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 3900
+    Value: 410
+    Icon: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Gold
+      Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 4215
+    Value: 420
+    Icon: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Gold
+      Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 4645
+    Value: 430
+    Icon: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Gold
+      Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 5220
+    Value: 440
+    Icon: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Gold
+      Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6000
+    Value: 470
+    Icon: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Amethyst
+      Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6265
+    Value: 480
+    Icon: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Amethyst
+      Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6360
+    Value: 490
+    Icon: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Amethyst
+      Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6485
+    Value: 500
+    Icon: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Amethyst
+      Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6660
+    Value: 510
+    Icon: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Amethyst
+      Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 6890
+    Value: 540
+    Icon: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Frost
+      Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 7200
+    Value: 550
+    Icon: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Frost
+      Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 7620
+    Value: 560
+    Icon: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Frost
+      Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 8190
+    Value: 570
+    Icon: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Frost
+      Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 8960
+    Value: 580
+    Icon: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Frost
+      Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 10000
+    Value: 610
+    Icon: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Fire
+      Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 10335
+    Value: 620
+    Icon: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Fire
+      Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 10450
+    Value: 630
+    Icon: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Fire
+      Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 10610
+    Value: 640
+    Icon: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Fire
+      Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 10820
+    Value: 650
+    Icon: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Fire
+      Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 11110
+    Value: 680
+    Icon: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Diamond
+      Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 11500
+    Value: 690
+    Icon: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Diamond
+      Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 12025
+    Value: 700
+    Icon: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Diamond
+      Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 12740
+    Value: 710
+    Icon: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Diamond
+      Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 13700
+    Value: 720
+    Icon: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Diamond
+      Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Price: 15000
+    Value: 750
+    Icon: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    CannonIcon:
+      Name: Wood
+      Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8baf7cc7541494f8acc1036b3fe21d6, type: 3}
+  m_Name: BallThemesSettings
+  m_EditorClassIdentifier: 
+  Themes:
+  - Name: Default
+    Balls:
+    - Nominal: 2
+      Sprite: {fileID: 9020785873920163041, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 976748872252615877, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 4
+      Sprite: {fileID: -8692380508159982064, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: -7114416218179630251, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 8
+      Sprite: {fileID: 8352137631006421560, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 5732196148698650948, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 16
+      Sprite: {fileID: -7173139305552718380, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 6350465984973916351, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 32
+      Sprite: {fileID: -4157119494023181440, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 3604838815383658181, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 64
+      Sprite: {fileID: 4905956789942393576, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: -3108524870098072412, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 128
+      Sprite: {fileID: -8673561480820011871, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 7940359709033949758, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 256
+      Sprite: {fileID: -5104705516630166044, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 2629408799580581624, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 512
+      Sprite: {fileID: 1491053850706000963, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: 7762221959820200590, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 1024
+      Sprite: {fileID: -9133669427008832509, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      SpikedSprite: {fileID: -2082943625404393504, guid: e0ed52e6ddf8856499787ab37ada798e, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+    - Nominal: 2048
+      Sprite: {fileID: -2658747035630594458, guid: fa49981935431fb458fcb823abcdb5fd, type: 3}
+      SpikedSprite: {fileID: 7425890467683598188, guid: 3df5e770404831e42990f690a3f8aa84, type: 3}
+      Tint: {r: 1, g: 1, b: 1, a: 1}
+  DefaultThemeNumber: 1

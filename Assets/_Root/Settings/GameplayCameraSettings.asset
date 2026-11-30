@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b7d82687cc94ca8b1212744c4495b5e, type: 3}
+  m_Name: GameplayCameraSettings
+  m_EditorClassIdentifier: 
+  OrthographicSize: 8
+  FitAspectRatio: 0
+  AspectRatio: {x: 9, y: 16}
+  UseSafeArea: 0
+  NearClipPlane: 0.1
+  FarClipPlane: 100
+  BackgroundColor: {r: 0.075, g: 0.12, b: 0.2, a: 1}
+  ShakeEnabled: 1
+  ShakeMultiplier: 1

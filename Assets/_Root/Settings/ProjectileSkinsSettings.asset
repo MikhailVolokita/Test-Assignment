@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 131f1cb30f3e4b61a702a71d64ac848a, type: 3}
+  m_Name: ProjectileSkinsSettings
+  m_EditorClassIdentifier:
+  Skins:
+  - Name: Wood
+    Sprite: {fileID: 2015020700, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Stone
+    Sprite: {fileID: -479577212, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Bronze
+    Sprite: {fileID: -1114900607, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Steel
+    Sprite: {fileID: -1883071607, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Sapphire
+    Sprite: {fileID: -1182386174, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Gold
+    Sprite: {fileID: 66485942, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Amethyst
+    Sprite: {fileID: 416927178, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Frost
+    Sprite: {fileID: -104458100, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Fire
+    Sprite: {fileID: -1059012404, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Diamond
+    Sprite: {fileID: -676141336, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}

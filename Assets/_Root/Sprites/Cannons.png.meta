@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: a1a1e392ccf41ed488563987a76c7d7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4741229038684965460
+    second: Cannon_Barrel_01
+  - first:
+      213: -3847084283295819535
+    second: Cannon_Barrel_02
+  - first:
+      213: -2556420815252687894
+    second: Cannon_Barrel_03
+  - first:
+      213: -4395950069690748109
+    second: Cannon_Barrel_04
+  - first:
+      213: -696032862817098481
+    second: Cannon_Barrel_05
+  - first:
+      213: 1633649086331059061
+    second: Cannon_Barrel_06
+  - first:
+      213: 1473174736325709207
+    second: Cannon_Barrel_07
+  - first:
+      213: -1713133751519054918
+    second: Cannon_Barrel_08
+  - first:
+      213: -892393235797313536
+    second: Cannon_Barrel_09
+  - first:
+      213: -5303229505153309944
+    second: Cannon_Barrel_10
+  - first:
+      213: -34371228890258289
+    second: Cannon_Base_01
+  - first:
+      213: 4525235237711857274
+    second: Cannon_Base_02
+  - first:
+      213: 782913949063352073
+    second: Cannon_Base_03
+  - first:
+      213: 1248283478
+    second: Cannon_Base_04
+  - first:
+      213: -895978779
+    second: Cannon_Base_05
+  - first:
+      213: 265883738
+    second: Cannon_Base_06
+  - first:
+      213: 1170776453
+    second: Cannon_Base_07
+  - first:
+      213: -1970200563
+    second: Cannon_Base_08
+  - first:
+      213: 1309217615
+    second: Cannon_Base_09
+  - first:
+      213: -1584726861
+    second: Cannon_Base_10
+  - first:
+      213: -542180491
+    second: Cannon_Wheel_01
+  - first:
+      213: 671383499
+    second: Cannon_Wheel_02
+  - first:
+      213: -458245600
+    second: Cannon_Wheel_03
+  - first:
+      213: 1635118187
+    second: Cannon_Wheel_04
+  - first:
+      213: 466863301
+    second: Cannon_Wheel_05
+  - first:
+      213: -1229415187
+    second: Cannon_Wheel_06
+  - first:
+      213: 1318518770
+    second: Cannon_Wheel_07
+  - first:
+      213: -329430644
+    second: Cannon_Wheel_08
+  - first:
+      213: 1368257246
+    second: Cannon_Wheel_09
+  - first:
+      213: -1761581447
+    second: Cannon_Wheel_10
+  - first:
+      213: 2015020700
+    second: Projectile_01
+  - first:
+      213: -479577212
+    second: Projectile_02
+  - first:
+      213: -1114900607
+    second: Projectile_03
+  - first:
+      213: -1883071607
+    second: Projectile_04
+  - first:
+      213: -1182386174
+    second: Projectile_05
+  - first:
+      213: 66485942
+    second: Projectile_06
+  - first:
+      213: 416927178
+    second: Projectile_07
+  - first:
+      213: -104458100
+    second: Projectile_08
+  - first:
+      213: -1059012404
+    second: Projectile_09
+  - first:
+      213: -676141336
+    second: Projectile_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cannon_Barrel_01
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 719
+        width: 146
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a8599c0ba3cc140800000000000000
+      internalID: 4741229038684965460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_02
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 718
+        width: 140
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f81a212a396c9ac0800000000000000
+      internalID: -3847084283295819535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_03
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 718
+        width: 139
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3f27220d4c58cd0800000000000000
+      internalID: -2556420815252687894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_04
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 718
+        width: 138
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333babdc3b27ef2c0800000000000000
+      internalID: -4395950069690748109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_05
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 718
+        width: 142
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05e9cb8cc13756f0800000000000000
+      internalID: -696032862817098481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_06
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 718
+        width: 148
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b77664033eba610800000000000000
+      internalID: 1633649086331059061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_07
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 718
+        width: 140
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d06c21e94c17410800000000000000
+      internalID: 1473174736325709207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_08
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 718
+        width: 145
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab379f7fde9b938e0800000000000000
+      internalID: -1713133751519054918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_09
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 718
+        width: 144
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008f65484159d93f0800000000000000
+      internalID: -892393235797313536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Barrel_10
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 718
+        width: 153
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80367fedcd42766b0800000000000000
+      internalID: -5303229505153309944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_01
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 509
+        width: 151
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84a087ac83e58ff0800000000000000
+      internalID: -34371228890258289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_02
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 509
+        width: 142
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7645e4197ddcce30800000000000000
+      internalID: 4525235237711857274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_03
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 509
+        width: 141
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f8e9fa6187dda00800000000000000
+      internalID: 782913949063352073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_04
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 509
+        width: 142
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d1af2e9f9586644abef59e06f3a904a
+      internalID: 1248283478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_05
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 508
+        width: 143
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5be9c76e80e0f49bcd3912a4a52773
+      internalID: -895978779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_06
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 509
+        width: 150
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5280aadb06e554fa866d7512710733
+      internalID: 265883738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_07
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 508
+        width: 140
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e73d5dc1b67f6241b5fa135fba9ec5b
+      internalID: 1170776453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_08
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 508
+        width: 147
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f092a6d27256146ba26e7edd6cddad
+      internalID: -1970200563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_09
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 508
+        width: 144
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f399136ad425df4281ca455b96e5e7d
+      internalID: 1309217615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Base_10
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 508
+        width: 152
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c581c0336d8004d8c11e1596a827ce
+      internalID: -1584726861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_01
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 291
+        width: 152
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3a2d26bc27aea45a6fb8a508c80087
+      internalID: -542180491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_02
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 291
+        width: 151
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e926bc69216a5c4caf83940e854e1a1
+      internalID: 671383499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_03
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 290
+        width: 153
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68d8771978c5ee4f91f478e065f5907
+      internalID: -458245600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_04
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 290
+        width: 149
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da9f7135c21342245996677ffcda5949
+      internalID: 1635118187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_05
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 290
+        width: 150
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61ba8ecc04e7b248bcad48d7ad058f6
+      internalID: 466863301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 290
+        width: 150
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b65ef5989c481104291752c21ad7f68d
+      internalID: -1229415187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_07
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 290
+        width: 150
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e548f43b70fb5ce4fade6f7e881344eb
+      internalID: 1318518770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_08
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 290
+        width: 151
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ef3866f10d6cc46ac0d319b78b4d1f
+      internalID: -329430644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_09
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 290
+        width: 151
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b15532a27ff19b64ea5409e20b1a6cdb
+      internalID: 1368257246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cannon_Wheel_10
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 289
+        width: 154
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492457010e6c8b94c9a993ec1920bae0
+      internalID: -1761581447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_01
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 79
+        width: 145
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71238a05f2b860847a0f1267be9133ab
+      internalID: 2015020700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_02
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 80
+        width: 145
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0da11d38ecde7547a00643a50295c95
+      internalID: -479577212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_03
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 79
+        width: 143
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808e70b5ada2ef64c825a96ff40aaaf6
+      internalID: -1114900607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_04
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 80
+        width: 144
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f80fd5a92ce3534388672ef709ca572
+      internalID: -1883071607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_05
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 79
+        width: 144
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba27750e718f7040837854ba125b091
+      internalID: -1182386174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_06
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 79
+        width: 145
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad694a64b6431549bee0308afad35d0
+      internalID: 66485942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_07
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 80
+        width: 144
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee895dad17a022c40abd915051f0483d
+      internalID: 416927178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_08
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 80
+        width: 143
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b270866a8d616f4419ef6148ed59a2a5
+      internalID: -104458100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_09
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 79
+        width: 146
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f655e65f5a1dcfd449f767bae5f2d971
+      internalID: -1059012404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectile_10
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 79
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dfabf16863c84e4da900aefe001f6db
+      internalID: -676141336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cannon_Barrel_01: 4741229038684965460
+      Cannon_Barrel_02: -3847084283295819535
+      Cannon_Barrel_03: -2556420815252687894
+      Cannon_Barrel_04: -4395950069690748109
+      Cannon_Barrel_05: -696032862817098481
+      Cannon_Barrel_06: 1633649086331059061
+      Cannon_Barrel_07: 1473174736325709207
+      Cannon_Barrel_08: -1713133751519054918
+      Cannon_Barrel_09: -892393235797313536
+      Cannon_Barrel_10: -5303229505153309944
+      Cannon_Base_01: -34371228890258289
+      Cannon_Base_02: 4525235237711857274
+      Cannon_Base_03: 782913949063352073
+      Cannon_Base_04: 1248283478
+      Cannon_Base_05: -895978779
+      Cannon_Base_06: 265883738
+      Cannon_Base_07: 1170776453
+      Cannon_Base_08: -1970200563
+      Cannon_Base_09: 1309217615
+      Cannon_Base_10: -1584726861
+      Cannon_Wheel_01: -542180491
+      Cannon_Wheel_02: 671383499
+      Cannon_Wheel_03: -458245600
+      Cannon_Wheel_04: 1635118187
+      Cannon_Wheel_05: 466863301
+      Cannon_Wheel_06: -1229415187
+      Cannon_Wheel_07: 1318518770
+      Cannon_Wheel_08: -329430644
+      Cannon_Wheel_09: 1368257246
+      Cannon_Wheel_10: -1761581447
+      Projectile_01: 2015020700
+      Projectile_02: -479577212
+      Projectile_03: -1114900607
+      Projectile_04: -1883071607
+      Projectile_05: -1182386174
+      Projectile_06: 66485942
+      Projectile_07: 416927178
+      Projectile_08: -104458100
+      Projectile_09: -1059012404
+      Projectile_10: -676141336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf1949f6191e46bd802fa2ca16738716, type: 3}
+  m_Name: CannonSkinsSettings
+  m_EditorClassIdentifier:
+  Skins:
+  - Name: Wood
+    Barrel: {fileID: 4741229038684965460, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: -34371228890258289, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: -542180491, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Stone
+    Barrel: {fileID: -3847084283295819535, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 4525235237711857274, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: 671383499, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Bronze
+    Barrel: {fileID: -2556420815252687894, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 782913949063352073, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: -458245600, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Steel
+    Barrel: {fileID: -4395950069690748109, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 1248283478, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: 1635118187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Sapphire
+    Barrel: {fileID: -696032862817098481, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: -895978779, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: 466863301, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Gold
+    Barrel: {fileID: 1633649086331059061, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 265883738, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: -1229415187, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Amethyst
+    Barrel: {fileID: 1473174736325709207, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 1170776453, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: 1318518770, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Frost
+    Barrel: {fileID: -1713133751519054918, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: -1970200563, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: -329430644, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Fire
+    Barrel: {fileID: -892393235797313536, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: 1309217615, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: 1368257246, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Name: Diamond
+    Barrel: {fileID: -5303229505153309944, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Base: {fileID: -1584726861, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Wheel: {fileID: -1761581447, guid: a1a1e392ccf41ed488563987a76c7d7e, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}

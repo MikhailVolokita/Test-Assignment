@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 3df5e770404831e42990f690a3f8aa84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6633280036720558556
+    second: Spawner_Atlas_11_RGBA_0
+  - first:
+      213: -4851285105152130507
+    second: Spawner_Atlas_11_RGBA_1
+  - first:
+      213: 9191612229160494592
+    second: Spawner_Atlas_11_RGBA_2
+  - first:
+      213: -2773996103902701385
+    second: Spawner_Atlas_11_RGBA_3
+  - first:
+      213: 325530208757878242
+    second: Spawner_Atlas_11_RGBA_4
+  - first:
+      213: 6697703678572319550
+    second: Spawner_Atlas_11_RGBA_5
+  - first:
+      213: -4371193852593252486
+    second: Spawner_Atlas_11_RGBA_6
+  - first:
+      213: -336243457156611386
+    second: Spawner_Atlas_11_RGBA_7
+  - first:
+      213: -5011881003446043382
+    second: Spawner_Atlas_11_RGBA_8
+  - first:
+      213: 1225211777702703101
+    second: Spawner_Atlas_11_RGBA_9
+  - first:
+      213: 7425890467683598188
+    second: Spawner_Atlas_11_RGBA_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 370
+        width: 238
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42eb49383fad1f3a0800000000000000
+      internalID: -6633280036720558556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 369
+        width: 238
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532834b66e5ccacb0800000000000000
+      internalID: -4851285105152130507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_2
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 369
+        width: 238
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0066f388f9a2f8f70800000000000000
+      internalID: 9191612229160494592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_3
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 370
+        width: 238
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8df82ad39c089d0800000000000000
+      internalID: -2773996103902701385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_4
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 370
+        width: 238
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed0ca80004848400800000000000000
+      internalID: 325530208757878242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_5
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 368
+        width: 238
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33512c720603fc50800000000000000
+      internalID: 6697703678572319550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_6
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 48
+        width: 238
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77dec3c9566653c0800000000000000
+      internalID: -4371193852593252486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_7
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 48
+        width: 238
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c281227b5c655bf0800000000000000
+      internalID: -336243457156611386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_8
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 48
+        width: 238
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0df11d08c8327ab0800000000000000
+      internalID: -5011881003446043382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_9
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 48
+        width: 238
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff2890de93d00110800000000000000
+      internalID: 1225211777702703101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spawner_Atlas_11_RGBA_10
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 50
+        width: 238
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f7d3b49001e0760800000000000000
+      internalID: 7425890467683598188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spawner_Atlas_11_RGBA_0: -6633280036720558556
+      Spawner_Atlas_11_RGBA_1: -4851285105152130507
+      Spawner_Atlas_11_RGBA_10: 7425890467683598188
+      Spawner_Atlas_11_RGBA_2: 9191612229160494592
+      Spawner_Atlas_11_RGBA_3: -2773996103902701385
+      Spawner_Atlas_11_RGBA_4: 325530208757878242
+      Spawner_Atlas_11_RGBA_5: 6697703678572319550
+      Spawner_Atlas_11_RGBA_6: -4371193852593252486
+      Spawner_Atlas_11_RGBA_7: -336243457156611386
+      Spawner_Atlas_11_RGBA_8: -5011881003446043382
+      Spawner_Atlas_11_RGBA_9: 1225211777702703101
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

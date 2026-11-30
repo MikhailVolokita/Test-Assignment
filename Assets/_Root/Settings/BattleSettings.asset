@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2df497de52c33e648a6fc67dbc680af5, type: 3}
+  m_Name: BattleSettings
+  m_EditorClassIdentifier: 
+  MergeRecipes: {fileID: 11400000, guid: d21d9739f8307124594535686a02664a, type: 2}
+  Rewards: {fileID: 11400000, guid: b7f76a207e2952b41b4d73e6c9542d45, type: 2}
+  BallTiers:
+  - {fileID: 11400000, guid: aebcce523c6ccb54685ae83443a1b271, type: 2}
+  - {fileID: 11400000, guid: 646dbcda81a6eff44a9d64450dbaf559, type: 2}
+  - {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+  - {fileID: 11400000, guid: 5f29e7af008f38641a4e3ebb2ee887da, type: 2}
+  - {fileID: 11400000, guid: 980fbfe95a6d2214cb1db32bd203afb1, type: 2}
+  - {fileID: 11400000, guid: 36db61d1aa629a144bf92c75a23a7490, type: 2}
+  - {fileID: 11400000, guid: 64b5d053b0c35214fb00a1bf40dfdedd, type: 2}
+  - {fileID: 11400000, guid: 65db6881a8583064b9e9cabc769e476a, type: 2}
+  - {fileID: 11400000, guid: e392c29a87dd6eb4fba6e96b1ea93f54, type: 2}
+  - {fileID: 11400000, guid: 478b991422cb7504d897ec5862d884cb, type: 2}
+  - {fileID: 11400000, guid: dbc3d52ea94069444a9bebe0ab95b5d2, type: 2}
+  Waves:
+  - Time: 0
+    Health: 100
+    PositionFromTop: {x: -3.0375, y: 2.025}
+    Velocity: {x: 2, y: -7.2}
+  - Time: 12
+    Health: 120
+    PositionFromTop: {x: 3.0375, y: 2.025}
+    Velocity: {x: -2, y: -7.2}
+  - Time: 27
+    Health: 140
+    PositionFromTop: {x: -3.0375, y: 2.025}
+    Velocity: {x: 2, y: -7.2}
+  InitialBalls:
+  - Tier: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+    PositionFromTop: {x: -1.575, y: 2.7}
+    Direction: {x: 1, y: -0.2}
+  - Tier: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+    PositionFromTop: {x: 3.375, y: 2.7}
+    Direction: {x: -1, y: -0.2}
+  SideEntryEnabled: 1
+  SideEntrySpeed: 1.5
+  Levels: {fileID: 11400000, guid: 77cbfdcc06944910b7934970d7d9b92f, type: 2}
+  BallThemes: {fileID: 11400000, guid: 223e7a504b9f48269a86c18b76da34c8, type: 2}
+  Width: 9
+  Height: 16
+  FloorY: 1.08
+  BackgroundColor: {r: 0.075, g: 0.12, b: 0.2, a: 1}
+  FloorColor: {r: 0.16, g: 0.24, b: 0.34, a: 1}
+  MobileTargetFrameRate: 60
+  StepDuration: 0.02
+  BallSpeed: 3.375
+  BallSpeedMultiplier: 1
+  SpawnObjectLimit: 18
+  RandomSeed: 173
+  DebugOverlay: {fileID: 11400000, guid: 5693420d4fa247839e5a7725670e06d0, type: 2}
+  CannonInvincible: 0
+  GeneratorSprite: {fileID: 1225211777702703101, guid: 3df5e770404831e42990f690a3f8aa84, type: 3}
+  GeneratorDamageNumberPrefab: {fileID: 431301638175637120, guid: 9805bd7c1b13f1f44ba86aca59c14a2c, type: 3}
+  GeneratorTint: {r: 1, g: 1, b: 1, a: 1}
+  GeneratorAppearanceNominal: 1024
+  GeneratorRadius: 0.675
+  GeneratorVisualScale: 1
+  SpawnInterval: 2.5
+  SpawnTier: {fileID: 11400000, guid: 204b6fbbff2e34a48b851d502820dd0c, type: 2}
+  SpawnOffset: 0.405
+  GeneratorKillReward: 15
